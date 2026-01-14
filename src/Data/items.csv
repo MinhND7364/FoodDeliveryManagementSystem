@@ -1,0 +1,181 @@
+itemid,name,price,description,shopid
+3001,Phở Size Lớn 1,65000.0,Nước dùng tái lăn béo ngậy hành chẻ thơm lừng,6000
+3002,Phở Size Lớn 2,80000.0,Bánh phở thái tay thủ công dai mềm vừa phải,6000
+3003,Phở Gia truyền 3,80000.0,Thịt bò xào lăn lửa lớn mềm ngọt đậm đà,6000
+3004,Phở Size Lớn 4,65000.0,Bánh phở thái tay thủ công dai mềm vừa phải,6000
+3005,Phở Gia truyền 5,40000.0,Nước hầm xương ống 24h ngọt thanh tự nhiên,6000
+3006,Phở Full topping 6,80000.0,Thịt bò xào lăn lửa lớn mềm ngọt đậm đà,6000
+3007,Phở Đặc biệt 7,40000.0,Thịt bò xào lăn lửa lớn mềm ngọt đậm đà,6000
+3008,Phở Size Lớn 8,30000.0,Nước dùng tái lăn béo ngậy hành chẻ thơm lừng,6000
+3009,Phở Thập cẩm 9,80000.0,Thịt bò xào lăn lửa lớn mềm ngọt đậm đà,6000
+3010,Phở Thập cẩm 10,30000.0,Bánh phở thái tay thủ công dai mềm vừa phải,6000
+3011,Phở Full topping 11,65000.0,Nước hầm xương ống 24h ngọt thanh tự nhiên,6000
+3012,Phở Full topping 12,80000.0,Thịt bò xào lăn lửa lớn mềm ngọt đậm đà,6000
+3013,Phở Full topping 13,40000.0,Hương vị phở bò phố cổ truyền thống đặc trưng,6000
+3014,Phở Gia truyền 14,40000.0,Nước dùng tái lăn béo ngậy hành chẻ thơm lừng,6000
+3015,Phở Size Lớn 15,50000.0,Thịt bò xào lăn lửa lớn mềm ngọt đậm đà,6000
+3016,Bún chả Thập cẩm 1,30000.0,Nước chấm chua ngọt hài hòa đu đủ giòn sần sật,6001
+3017,Bún chả Thập cẩm 2,30000.0,Nước chấm chua ngọt hài hòa đu đủ giòn sần sật,6001
+3018,Bún chả Full topping 3,30000.0,Nước chấm chua ngọt hài hòa đu đủ giòn sần sật,6001
+3019,Bún chả Full topping 4,50000.0,Combo Tổng thống Obama từng thưởng thức,6001
+3020,Bún chả Gia truyền 5,80000.0,Nước chấm chua ngọt hài hòa đu đủ giòn sần sật,6001
+3021,Bún chả Size Lớn 6,80000.0,Thịt nướng than hoa cháy cạnh thơm mùi khói,6001
+3022,Bún chả Đặc biệt 7,50000.0,Nước chấm chua ngọt hài hòa đu đủ giòn sần sật,6001
+3023,Bún chả Đặc biệt 8,80000.0,Nem cua bể giòn rụm nhân tôm thịt đầy đặn,6001
+3024,Bún chả Đặc biệt 9,50000.0,Chả viên mềm ẩm tẩm ướp gia vị bí truyền,6001
+3025,Bún chả Thập cẩm 10,40000.0,Thịt nướng than hoa cháy cạnh thơm mùi khói,6001
+3026,Bún chả Thập cẩm 11,50000.0,Combo Tổng thống Obama từng thưởng thức,6001
+3027,Bún chả Size Lớn 12,80000.0,Combo Tổng thống Obama từng thưởng thức,6001
+3028,Bún chả Full topping 13,80000.0,Thịt nướng than hoa cháy cạnh thơm mùi khói,6001
+3029,Bún chả Full topping 14,40000.0,Nước chấm chua ngọt hài hòa đu đủ giòn sần sật,6001
+3030,Bún chả Full topping 15,50000.0,Nước chấm chua ngọt hài hòa đu đủ giòn sần sật,6001
+3031,Đặc sản Gia truyền 1,80000.0,Vị béo ngậy của mỡ cá hòa quyện cùng bún rối,6002
+3032,Đặc sản Gia truyền 2,40000.0,Ăn kèm mắm tôm pha chanh ớt sủi bọt cực ngon,6002
+3033,Đặc sản Thập cẩm 3,50000.0,Rau thì là và hành lá đảo chín tái thơm phức,6002
+3034,Đặc sản Full topping 4,40000.0,Cá lăng tươi tẩm riềng mẻ nghệ vàng ươm,6002
+3035,Đặc sản Đặc biệt 5,40000.0,Đặc sản Hà Nội nức tiếng gần xa,6002
+3036,Đặc sản Thập cẩm 6,30000.0,Vị béo ngậy của mỡ cá hòa quyện cùng bún rối,6002
+3037,Đặc sản Size Lớn 7,50000.0,Ăn kèm mắm tôm pha chanh ớt sủi bọt cực ngon,6002
+3038,Đặc sản Đặc biệt 8,80000.0,Cá lăng tươi tẩm riềng mẻ nghệ vàng ươm,6002
+3039,Đặc sản Full topping 9,50000.0,Rau thì là và hành lá đảo chín tái thơm phức,6002
+3040,Đặc sản Thập cẩm 10,40000.0,Rau thì là và hành lá đảo chín tái thơm phức,6002
+3041,Đặc sản Full topping 11,80000.0,Vị béo ngậy của mỡ cá hòa quyện cùng bún rối,6002
+3042,Đặc sản Đặc biệt 12,40000.0,Vị béo ngậy của mỡ cá hòa quyện cùng bún rối,6002
+3043,Đặc sản Gia truyền 13,40000.0,Vị béo ngậy của mỡ cá hòa quyện cùng bún rối,6002
+3044,Đặc sản Gia truyền 14,50000.0,Cá lăng tươi tẩm riềng mẻ nghệ vàng ươm,6002
+3045,Đặc sản Đặc biệt 15,65000.0,Ăn kèm mắm tôm pha chanh ớt sủi bọt cực ngon,6002
+3046,Cafe Đặc biệt 1,30000.0,Sự kết hợp hoàn hảo giữa vị đắng và vị béo,6003
+3047,Cafe Đặc biệt 2,30000.0,Lớp kem trứng đánh bông mịn béo ngậy khó cưỡng,6003
+3048,Cafe Size Lớn 3,40000.0,Hương vị Cafe Trứng trứ danh từ năm 1946,6003
+3049,Cafe Đặc biệt 4,65000.0,Sự kết hợp hoàn hảo giữa vị đắng và vị béo,6003
+3050,Cafe Full topping 5,30000.0,Cafe rang xay nguyên chất thơm lừng góc phố,6003
+3051,Cafe Size Lớn 6,65000.0,Cafe Robusta đậm đặc đắng nhẹ hậu ngọt,6003
+3052,Cafe Gia truyền 7,50000.0,Cafe Robusta đậm đặc đắng nhẹ hậu ngọt,6003
+3053,Cafe Size Lớn 8,80000.0,Cafe rang xay nguyên chất thơm lừng góc phố,6003
+3054,Cafe Thập cẩm 9,40000.0,Cafe rang xay nguyên chất thơm lừng góc phố,6003
+3055,Cafe Đặc biệt 10,65000.0,Lớp kem trứng đánh bông mịn béo ngậy khó cưỡng,6003
+3056,Cafe Gia truyền 11,40000.0,Cafe rang xay nguyên chất thơm lừng góc phố,6003
+3057,Cafe Full topping 12,30000.0,Cafe rang xay nguyên chất thơm lừng góc phố,6003
+3058,Cafe Full topping 13,50000.0,Lớp kem trứng đánh bông mịn béo ngậy khó cưỡng,6003
+3059,Cafe Size Lớn 14,30000.0,Cafe Robusta đậm đặc đắng nhẹ hậu ngọt,6003
+3060,Cafe Đặc biệt 15,65000.0,Cafe Robusta đậm đặc đắng nhẹ hậu ngọt,6003
+3061,Bánh mì Thập cẩm 1,65000.0,Pate gan gà tự làm mềm mịn tan trong miệng,6004
+3062,Bánh mì Size Lớn 2,40000.0,Nhân thập cẩm xào bơ thơm lừng béo ngậy,6004
+3063,Bánh mì Size Lớn 3,30000.0,Full topping xúc xích chả trứng lạp xưởng,6004
+3064,Bánh mì Gia truyền 4,50000.0,Pate gan gà tự làm mềm mịn tan trong miệng,6004
+3065,Bánh mì Size Lớn 5,40000.0,Sốt ớt chưng cay nồng kích thích vị giác,6004
+3066,Bánh mì Gia truyền 6,65000.0,Nhân thập cẩm xào bơ thơm lừng béo ngậy,6004
+3067,Bánh mì Full topping 7,65000.0,Vỏ bánh mì giòn tan ruột đặc nóng hổi,6004
+3068,Bánh mì Thập cẩm 8,80000.0,Vỏ bánh mì giòn tan ruột đặc nóng hổi,6004
+3069,Bánh mì Gia truyền 9,40000.0,Full topping xúc xích chả trứng lạp xưởng,6004
+3070,Bánh mì Thập cẩm 10,40000.0,Nhân thập cẩm xào bơ thơm lừng béo ngậy,6004
+3071,Bánh mì Size Lớn 11,40000.0,Full topping xúc xích chả trứng lạp xưởng,6004
+3072,Bánh mì Đặc biệt 12,50000.0,Sốt ớt chưng cay nồng kích thích vị giác,6004
+3073,Bánh mì Full topping 13,65000.0,Full topping xúc xích chả trứng lạp xưởng,6004
+3074,Bánh mì Gia truyền 14,30000.0,Vỏ bánh mì giòn tan ruột đặc nóng hổi,6004
+3075,Bánh mì Gia truyền 15,80000.0,Vỏ bánh mì giòn tan ruột đặc nóng hổi,6004
+3076,Bún đậu Full topping 1,65000.0,Đậu mơ rán giòn vỏ trong mềm như sữa,6005
+3077,Bún đậu Thập cẩm 2,40000.0,Đậu mơ rán giòn vỏ trong mềm như sữa,6005
+3078,Bún đậu Đặc biệt 3,80000.0,Dồi sụn rán thơm phức lòng non trắng giòn,6005
+3079,Bún đậu Full topping 4,65000.0,Đậu mơ rán giòn vỏ trong mềm như sữa,6005
+3080,Bún đậu Gia truyền 5,50000.0,Chả cốm dẻo thơm thịt chân giò luộc thái mỏng,6005
+3081,Bún đậu Gia truyền 6,80000.0,Mắm tôm Hậu Lộc pha ngon chuẩn vị,6005
+3082,Bún đậu Gia truyền 7,30000.0,Dồi sụn rán thơm phức lòng non trắng giòn,6005
+3083,Bún đậu Thập cẩm 8,30000.0,Dồi sụn rán thơm phức lòng non trắng giòn,6005
+3084,Bún đậu Gia truyền 9,80000.0,Mẹt tá lả đầy đủ các loại topping tinh túy nhất,6005
+3085,Bún đậu Thập cẩm 10,40000.0,Mắm tôm Hậu Lộc pha ngon chuẩn vị,6005
+3086,Bún đậu Gia truyền 11,50000.0,Chả cốm dẻo thơm thịt chân giò luộc thái mỏng,6005
+3087,Bún đậu Gia truyền 12,30000.0,Đậu mơ rán giòn vỏ trong mềm như sữa,6005
+3088,Bún đậu Gia truyền 13,80000.0,Dồi sụn rán thơm phức lòng non trắng giòn,6005
+3089,Bún đậu Thập cẩm 14,30000.0,Chả cốm dẻo thơm thịt chân giò luộc thái mỏng,6005
+3090,Bún đậu Thập cẩm 15,30000.0,Dồi sụn rán thơm phức lòng non trắng giòn,6005
+3091,Xôi Gia truyền 1,30000.0,Xôi xéo đỗ xanh hành phi thơm nức mũi,6006
+3092,Xôi Gia truyền 2,30000.0,Hạt nếp cái hoa vàng đồ dẻo bóng mẩy,6006
+3093,Xôi Gia truyền 3,80000.0,Xôi xéo đỗ xanh hành phi thơm nức mũi,6006
+3094,Xôi Full topping 4,40000.0,Món ăn đêm quen thuộc của người Hà Nội,6006
+3095,Xôi Gia truyền 5,40000.0,Gà xé phay dai ngọt pate gan béo ngậy,6006
+3096,Xôi Đặc biệt 6,50000.0,Hạt nếp cái hoa vàng đồ dẻo bóng mẩy,6006
+3097,Xôi Size Lớn 7,40000.0,Hạt nếp cái hoa vàng đồ dẻo bóng mẩy,6006
+3098,Xôi Thập cẩm 8,30000.0,Thịt kho tàu mềm rục trứng kho đậm đà,6006
+3099,Xôi Size Lớn 9,30000.0,Món ăn đêm quen thuộc của người Hà Nội,6006
+3100,Xôi Size Lớn 10,40000.0,Hạt nếp cái hoa vàng đồ dẻo bóng mẩy,6006
+3101,Xôi Đặc biệt 11,40000.0,Thịt kho tàu mềm rục trứng kho đậm đà,6006
+3102,Xôi Đặc biệt 12,80000.0,Món ăn đêm quen thuộc của người Hà Nội,6006
+3103,Xôi Full topping 13,30000.0,Thịt kho tàu mềm rục trứng kho đậm đà,6006
+3104,Xôi Size Lớn 14,50000.0,Thịt kho tàu mềm rục trứng kho đậm đà,6006
+3105,Xôi Gia truyền 15,50000.0,Hạt nếp cái hoa vàng đồ dẻo bóng mẩy,6006
+3106,Ăn vặt Size Lớn 1,30000.0,Vị chua ngọt cay hài hòa giải ngấy cực tốt,6007
+3107,Ăn vặt Gia truyền 2,30000.0,Đu đủ bào sợi giòn tan thấm đẫm nước sốt,6007
+3108,Ăn vặt Full topping 3,65000.0,Đu đủ bào sợi giòn tan thấm đẫm nước sốt,6007
+3109,Ăn vặt Gia truyền 4,30000.0,Vị chua ngọt cay hài hòa giải ngấy cực tốt,6007
+3110,Ăn vặt Đặc biệt 5,65000.0,Vị chua ngọt cay hài hòa giải ngấy cực tốt,6007
+3111,Ăn vặt Đặc biệt 6,50000.0,Món ăn vặt đường phố kinh điển phố cổ,6007
+3112,Ăn vặt Gia truyền 7,40000.0,Đu đủ bào sợi giòn tan thấm đẫm nước sốt,6007
+3113,Ăn vặt Full topping 8,80000.0,Thịt bò khô tẩm ướp ngũ vị hương đậm đà,6007
+3114,Ăn vặt Gia truyền 9,65000.0,Món ăn vặt đường phố kinh điển phố cổ,6007
+3115,Ăn vặt Full topping 10,40000.0,Lạc rang thơm bùi rau kinh giới tươi mát,6007
+3116,Ăn vặt Gia truyền 11,40000.0,Lạc rang thơm bùi rau kinh giới tươi mát,6007
+3117,Ăn vặt Full topping 12,80000.0,Thịt bò khô tẩm ướp ngũ vị hương đậm đà,6007
+3118,Ăn vặt Thập cẩm 13,30000.0,Món ăn vặt đường phố kinh điển phố cổ,6007
+3119,Ăn vặt Gia truyền 14,65000.0,Đu đủ bào sợi giòn tan thấm đẫm nước sốt,6007
+3120,Ăn vặt Thập cẩm 15,80000.0,Món ăn vặt đường phố kinh điển phố cổ,6007
+3121,Phở cuốn Full topping 1,30000.0,Bánh phở mỏng dai cuốn thịt bò xào lăn,6008
+3122,Phở cuốn Thập cẩm 2,50000.0,Chấm nước mắm chua ngọt tỏi ớt đưa miệng,6008
+3123,Phở cuốn Đặc biệt 3,80000.0,Hương vị thanh tao không dầu mỡ,6008
+3124,Phở cuốn Đặc biệt 4,50000.0,Rau xà lách tươi sạch thanh mát giải nhiệt,6008
+3125,Phở cuốn Full topping 5,30000.0,Rau xà lách tươi sạch thanh mát giải nhiệt,6008
+3126,Phở cuốn Đặc biệt 6,30000.0,Bánh phở mỏng dai cuốn thịt bò xào lăn,6008
+3127,Phở cuốn Thập cẩm 7,80000.0,Rau xà lách tươi sạch thanh mát giải nhiệt,6008
+3128,Phở cuốn Gia truyền 8,40000.0,Hương vị thanh tao không dầu mỡ,6008
+3129,Phở cuốn Size Lớn 9,30000.0,Chấm nước mắm chua ngọt tỏi ớt đưa miệng,6008
+3130,Phở cuốn Full topping 10,30000.0,Thịt bò mềm ngọt xào vừa chín tới,6008
+3131,Phở cuốn Full topping 11,50000.0,Hương vị thanh tao không dầu mỡ,6008
+3132,Phở cuốn Size Lớn 12,50000.0,Hương vị thanh tao không dầu mỡ,6008
+3133,Phở cuốn Đặc biệt 13,65000.0,Chấm nước mắm chua ngọt tỏi ớt đưa miệng,6008
+3134,Phở cuốn Gia truyền 14,40000.0,Rau xà lách tươi sạch thanh mát giải nhiệt,6008
+3135,Phở cuốn Đặc biệt 15,50000.0,Chấm nước mắm chua ngọt tỏi ớt đưa miệng,6008
+3136,Tráng miệng Thập cẩm 1,30000.0,Đậu xanh bùi bùi sữa dừa béo ngậy,6009
+3137,Tráng miệng Đặc biệt 2,65000.0,Đậu xanh bùi bùi sữa dừa béo ngậy,6009
+3138,Tráng miệng Size Lớn 3,40000.0,Kem ốc quế vỏ giòn tan mát lạnh sảng khoái,6009
+3139,Tráng miệng Size Lớn 4,50000.0,Chất kem mịn màng ngọt thanh không gắt,6009
+3140,Tráng miệng Thập cẩm 5,40000.0,Chất kem mịn màng ngọt thanh không gắt,6009
+3141,Tráng miệng Gia truyền 6,40000.0,Kem ốc quế vỏ giòn tan mát lạnh sảng khoái,6009
+3142,Tráng miệng Đặc biệt 7,65000.0,Đậu xanh bùi bùi sữa dừa béo ngậy,6009
+3143,Tráng miệng Thập cẩm 8,65000.0,Vị cốm thơm mát đặc trưng mùa thu Hà Nội,6009
+3144,Tráng miệng Size Lớn 9,65000.0,Kem ốc quế vỏ giòn tan mát lạnh sảng khoái,6009
+3145,Tráng miệng Full topping 10,40000.0,Chất kem mịn màng ngọt thanh không gắt,6009
+3146,Tráng miệng Size Lớn 11,30000.0,Vị cốm thơm mát đặc trưng mùa thu Hà Nội,6009
+3147,Tráng miệng Size Lớn 12,30000.0,Hương vị tuổi thơ của bao thế hệ,6009
+3148,Tráng miệng Đặc biệt 13,30000.0,Đậu xanh bùi bùi sữa dừa béo ngậy,6009
+3149,Tráng miệng Gia truyền 14,50000.0,Đậu xanh bùi bùi sữa dừa béo ngậy,6009
+3150,Tráng miệng Full topping 15,80000.0,Hương vị tuổi thơ của bao thế hệ,6009
+3151,Bánh cuốn Thập cẩm 1,40000.0,Bánh tráng tay thủ công mềm mướt,6010
+3152,Bánh cuốn Đặc biệt 2,30000.0,Bánh tráng mỏng tang như lụa nhân thịt mộc nhĩ,6010
+3153,Bánh cuốn Thập cẩm 3,80000.0,Chả quế nướng thơm ngon ăn kèm tuyệt hảo,6010
+3154,Bánh cuốn Gia truyền 4,80000.0,Bánh tráng tay thủ công mềm mướt,6010
+3155,Bánh cuốn Đặc biệt 5,30000.0,Chả quế nướng thơm ngon ăn kèm tuyệt hảo,6010
+3156,Bánh cuốn Gia truyền 6,30000.0,Chả quế nướng thơm ngon ăn kèm tuyệt hảo,6010
+3157,Bánh cuốn Đặc biệt 7,30000.0,Bánh tráng tay thủ công mềm mướt,6010
+3158,Bánh cuốn Thập cẩm 8,40000.0,Bánh tráng tay thủ công mềm mướt,6010
+3159,Bánh cuốn Thập cẩm 9,30000.0,Hành phi tự làm vàng ruộm giòn tan,6010
+3160,Bánh cuốn Size Lớn 10,80000.0,Bánh tráng mỏng tang như lụa nhân thịt mộc nhĩ,6010
+3161,Bánh cuốn Đặc biệt 11,65000.0,Nước chấm nóng hổi pha tinh dầu cà cuống,6010
+3162,Bánh cuốn Thập cẩm 12,30000.0,Hành phi tự làm vàng ruộm giòn tan,6010
+3163,Bánh cuốn Gia truyền 13,80000.0,Chả quế nướng thơm ngon ăn kèm tuyệt hảo,6010
+3164,Bánh cuốn Gia truyền 14,80000.0,Chả quế nướng thơm ngon ăn kèm tuyệt hảo,6010
+3165,Bánh cuốn Full topping 15,30000.0,Chả quế nướng thơm ngon ăn kèm tuyệt hảo,6010
+3166,Cháo Thập cẩm 1,80000.0,Ruốc thịt bông tơi đậm đà gia vị,6011
+3167,Cháo Size Lớn 2,65000.0,Cháo bột gạo xay mịn màng như nhung,6011
+3168,Cháo Full topping 3,50000.0,Sườn sụn ninh nhừ giòn sần sật,6011
+3169,Cháo Full topping 4,50000.0,Sườn sụn ninh nhừ giòn sần sật,6011
+3170,Cháo Full topping 5,40000.0,Thêm chút tiêu bắc và ớt bột ấm bụng,6011
+3171,Cháo Đặc biệt 6,50000.0,Thêm chút tiêu bắc và ớt bột ấm bụng,6011
+3172,Cháo Full topping 7,40000.0,Thêm chút tiêu bắc và ớt bột ấm bụng,6011
+3173,Cháo Đặc biệt 8,50000.0,Ruốc thịt bông tơi đậm đà gia vị,6011
+3174,Cháo Gia truyền 9,50000.0,Cháo bột gạo xay mịn màng như nhung,6011
+3175,Cháo Gia truyền 10,65000.0,Ruốc thịt bông tơi đậm đà gia vị,6011
+3176,Cháo Gia truyền 11,80000.0,Thêm chút tiêu bắc và ớt bột ấm bụng,6011
+3177,Cháo Size Lớn 12,40000.0,Ruốc thịt bông tơi đậm đà gia vị,6011
+3178,Cháo Full topping 13,80000.0,Quẩy cắt nhỏ giòn tan ăn kèm cháo nóng,6011
+3179,Cháo Đặc biệt 14,80000.0,Ruốc thịt bông tơi đậm đà gia vị,6011
+3180,Cháo Gia truyền 15,40000.0,Quẩy cắt nhỏ giòn tan ăn kèm cháo nóng,6011

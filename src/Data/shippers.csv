@@ -1,0 +1,23 @@
+name,phone,address,shipperid,vehicle,location,username,password,isLocked
+Phạm Đức Tùng,0943624763,482 Ngõ 47 Thụy Khuê - Tây Hồ,2000,Yamaha Sirius,Hai Bà Trưng,shipper1,123,false
+Nguyễn Thị Chi,0975144639,983 Đại Cồ Việt - Hai Bà Trưng,2001,Honda AirBlade,Thanh Xuân,shipper2,123,false
+Bùi Văn Bình,0911195356,201 Ngõ 29 Thụy Khuê - Tây Hồ,2002,Honda Wave,Thanh Xuân,shipper3,123,false
+Võ Tuấn Hà,0924969180,300 Âu Cơ - Tây Hồ,2003,Honda AirBlade,Tây Hồ,shipper4,123,false
+Trần Tuấn Huy,0922463592,541 Tràng Tiền - Hoàn Kiếm,2004,Yamaha Sirius,Hoàn Kiếm,shipper5,123,false
+Vũ Thu Linh,0946299001,286 Lạc Long Quân - Tây Hồ,2005,Honda AirBlade,Hoàn Kiếm,shipper6,123,true
+Huỳnh Văn Quân,0959299871,8 Ngõ 98 Phố Huế - Hoàn Kiếm,2006,Honda AirBlade,Hoàn Kiếm,shipper7,123,false
+Trần Ngọc Cường,0996419021,813 Liễu Giai - Ba Đình,2007,Honda AirBlade,Hoàn Kiếm,shipper8,123,false
+Trần Thị Hà,0922102676,459 Ngõ 48 Âu Cơ - Tây Hồ,2008,Yamaha Sirius,Tây Hồ,shipper9,123,false
+Vũ Thu Quân,0985022997,607 Ngõ 97 Thụy Khuê - Tây Hồ,2009,Honda AirBlade,Hai Bà Trưng,shipper10,123,false
+Hoàng Quang Quân,0935136888,171 Ngõ 59 Liễu Giai - Ba Đình,2010,Honda Vision,Cầu Giấy,shipper11,123,false
+Võ Ngọc Dung,0962388881,134 Phố Huế - Hoàn Kiếm,2011,Yamaha Sirius,Ba Đình,shipper12,123,false
+Bùi Hồng Anh,0947828183,933 Ngõ 4 Thái Hà - Đống Đa,2012,Honda Vision,Cầu Giấy,shipper13,123,false
+Trần Thu Linh,0974849259,426 Lạc Long Quân - Tây Hồ,2013,Honda Wave,Cầu Giấy,shipper14,123,false
+Phạm Minh Dung,0995737202,611 Ngõ 55 Nguyễn Phong Sắc - Cầu Giấy,2014,Honda Wave,Hai Bà Trưng,shipper15,123,false
+Trần Văn Huy,0946799582,13 Đinh Tiên Hoàng - Hoàn Kiếm,2015,Honda Wave,Thanh Xuân,shipper16,123,false
+Lê Hồng Huy,0969793466,717 Ngõ 17 Bà Triệu - Hai Bà Trưng,2016,Yamaha Sirius,Hoàn Kiếm,shipper17,123,false
+Hoàng Quang Huy,0932134503,794 Thái Hà - Đống Đa,2017,Honda Wave,Hai Bà Trưng,shipper18,123,false
+Bùi Hồng Chi,0919472954,48 Tràng Tiền - Hoàn Kiếm,2018,Honda Vision,Thanh Xuân,shipper19,123,false
+Trần Ngọc Hà,0960999250,662 Xuân Diệu - Tây Hồ,2019,Honda Vision,Đống Đa,shipper20,123,false
+Nguyễn Đạt Minh,0372564706,96 Giáp Bát - Giải Phóng,2020,AirBlade,Hai Bà Trưng,shipper21,123,false
+Trần Đình Bắc,0972875838,100 Ô Chợ Dừa - Đống Đa - TP.Hà Nội,2021,Air Blade 150,Đống Đa,shipper100,12345,false

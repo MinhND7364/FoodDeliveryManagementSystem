@@ -1,0 +1,53 @@
+name,phone,address,customerid,username,password,isLocked
+Hoàng Đức Giang,0925110685,495 Xuân Diệu - Tây Hồ,1000,customer1,123,false
+Võ Minh Dũng,0943246633,320 Ngõ 9 Láng Hạ - Đống Đa,1001,customer2,123,false
+Trần Ngọc Quân,0952670676,856 Hàng Bài - Hoàn Kiếm,1002,customer3,123,true
+Bùi Ngọc Trang,0913789876,730 Nguyễn Phong Sắc - Cầu Giấy,1003,customer4,123,false
+Đỗ Thị Long,0927874357,983 Cầu Giấy - Cầu Giấy,1004,customer5,123,true
+Vũ Minh Giang,0928059111,240 Lò Đúc - Hai Bà Trưng,1005,customer6,1234,false
+Trần Đức Linh,0988944485,854 Ngõ 68 Đinh Tiên Hoàng - Hoàn Kiếm,1006,customer7,123,true
+Đặng Tuấn Hiếu,0954201387,783 Tây Sơn - Đống Đa,1007,customer8,123,true
+Huỳnh Ngọc Giang,0922960535,266 Nguyễn Lương Bằng - Đống Đa,1008,customer9,123,false
+Phan Tuấn Bình,0922648480,693 Ngõ 47 Hai Bà Trưng - Hoàn Kiếm,1009,customer10,123,false
+Phạm Quang Dung,0970824741,60 Nguyễn Phong Sắc - Cầu Giấy,1010,customer11,123,false
+Lê Thanh Huy,0921445895,747 Ngõ 52 Nguyễn Trãi - Thanh Xuân,1011,customer12,123,false
+Trần Tuấn Long,0953552464,923 Xuân Diệu - Tây Hồ,1012,customer13,123,false
+Trần Thu Linh,0970154125,901 Ngõ 26 Láng Hạ - Đống Đa,1013,customer14,123,false
+Nguyễn Quang Hà,0983776071,80 Duy Tân - Cầu Giấy,1014,customer15,123,false
+Đỗ Khánh Chi,0910532992,645 Ngõ 76 Xã Đàn - Đống Đa,1015,customer16,123,false
+Trần Thị Dung,0978314560,492 Cầu Giấy - Cầu Giấy,1016,customer17,123,false
+Nguyễn Thu Quân,0990952305,669 Ngõ 64 Thụy Khuê - Tây Hồ,1017,customer18,123,false
+Bùi Khánh Huy,0918996948,849 Ngõ 61 Trần Thái Tông - Cầu Giấy,1018,customer19,123,false
+Trần Thu Bình,0924177126,96 Lê Văn Lương - Thanh Xuân,1019,customer20,123,false
+Bùi Tuấn Dũng,0945771644,686 Lò Đúc - Hai Bà Trưng,1020,customer21,123,false
+Hoàng Văn Long,0926985368,202 Trần Khát Chân - Hai Bà Trưng,1021,customer22,123,false
+Bùi Thị Tùng,0947618065,598 Khuất Duy Tiến - Thanh Xuân,1022,customer23,123,false
+Vũ Hồng Tùng,0915368456,844 Hồ Tùng Mậu - Cầu Giấy,1023,customer24,123,false
+Trần Thu Giang,0992862024,439 Ngõ 1 Lò Đúc - Hai Bà Trưng,1024,customer25,123,false
+Trần Thanh Cường,0943510637,481 Xuân Diệu - Tây Hồ,1025,customer26,123,false
+Vũ Thị Dũng,0998085140,573 Ngõ 94 Lò Đúc - Hai Bà Trưng,1026,customer27,123,false
+Lê Đức Nam,0971210061,336 Tràng Tiền - Hoàn Kiếm,1027,customer28,123,false
+Phạm Khánh Nam,0913681430,304 Tây Sơn - Đống Đa,1028,customer29,123,false
+Võ Ngọc Tùng,0989484574,539 Nguyễn Phong Sắc - Cầu Giấy,1029,customer30,123,false
+Đặng Văn Tùng,0999963415,322 Khuất Duy Tiến - Thanh Xuân,1030,customer31,123,false
+Hoàng Thanh Huy,0937186026,572 Nguyễn Phong Sắc - Cầu Giấy,1031,customer32,123,false
+Vũ Văn Long,0932761585,198 Ngõ 11 Âu Cơ - Tây Hồ,1032,customer33,123,false
+Đặng Tuấn Bình,0987248822,368 Khuất Duy Tiến - Thanh Xuân,1033,customer34,123,false
+Đỗ Tuấn Hiếu,0950564869,166 Thụy Khuê - Tây Hồ,1034,customer35,123,false
+Huỳnh Khánh Quân,0922554026,972 Lạc Long Quân - Tây Hồ,1035,customer36,123,false
+Đỗ Văn Anh,0938220962,843 Trần Khát Chân - Hai Bà Trưng,1036,customer37,123,false
+Phan Khánh Phúc,0977764079,642 Láng Hạ - Đống Đa,1037,customer38,123,false
+Vũ Khánh Cường,0979073133,391 Liễu Giai - Ba Đình,1038,customer39,123,false
+Huỳnh Quang Linh,0998692371,109 Hai Bà Trưng - Hoàn Kiếm,1039,customer40,123,false
+Đặng Văn Linh,0966527918,481 Tây Sơn - Đống Đa,1040,customer41,123,false
+Phạm Thị Linh,0946432831,169 Liễu Giai - Ba Đình,1041,customer42,123,false
+Phạm Minh Linh,0964751275,739 Nguyễn Lương Bằng - Đống Đa,1042,customer43,123,false
+Bùi Tuấn Phúc,0996934185,387 Ngõ 68 Xuân Thủy - Cầu Giấy,1043,customer44,123,false
+Lê Ngọc Chi,0936907883,925 Hồ Tùng Mậu - Cầu Giấy,1044,customer45,123,false
+Hoàng Khánh Long,0997996652,181 Khuất Duy Tiến - Thanh Xuân,1045,customer46,123,false
+Hoàng Văn Nam,0992264927,384 Duy Tân - Cầu Giấy,1046,customer47,123,false
+Võ Đức Dung,0955703110,517 Thụy Khuê - Tây Hồ,1047,customer48,123,false
+Bùi Thị Cường,0941177099,309 Xuân Thủy - Cầu Giấy,1048,customer49,123,false
+Hoàng Ngọc Hiếu,0948291061,405 Ngõ 44 Lạc Long Quân - Tây Hồ,1049,customer50,123,false
+Đinh Quang Hiệp,0937456207,24 Hoàng Mai - Trương Định,1050,customer51,123,false
+Phạm Ngọc Mai,0978657333,50 Quảng An - Tây Hồ - TP. Hà Nội,1051,customer100,12345678,false
